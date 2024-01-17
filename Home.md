@@ -1,4 +1,4 @@
-# KNES 381 Computer Applications in Knesiology
+# KNES 381 Computer Applications in Kinesiology
 ## _By: Nicole McLean_
 ---
 
